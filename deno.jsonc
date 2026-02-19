@@ -1,0 +1,8 @@
+{
+  "tasks": {
+    "serve": "deno run --allow-net --allow-read=. main.ts"
+  },
+  "imports": {
+    "@std/http": "jsr:@std/http@^1.0.24"
+  }
+}
